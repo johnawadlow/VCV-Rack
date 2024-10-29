@@ -1,0 +1,8 @@
+I have an XPS 15 9500 laptop.  The charging doesn't always connect when connecting the charging cable
+
+
+
+
+This is not a cable, battery issue, or hardware issue.  If I unplug the laptop, close it, open it, and wait until everything starts, then plug it in, the charging connection is made. I have done this hundreds of times over the last few years. If I restart the laptop, it restarts, fails, restarts and then charging connection is lost.  The issue is sometimes there's an update for Windows and it restarts in the middle of the night, and then the battery drains because the smart charging software is broken. Repeatable steps point to this being a driver issue.  Too many people have reported this; it's all over the message boards, including this one.  I was hoping that a driver update would be created, but after 4 years I've given up that Dell cares about their customers.
+
+

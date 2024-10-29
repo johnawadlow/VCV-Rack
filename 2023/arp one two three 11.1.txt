@@ -1,0 +1,44 @@
+Valley: Valley (https://valleyaudio.github.io)
+    Plateau
+VCV: VCV Free (https://vcvrack.com/Free)
+    Delay
+    Octave
+VCV: VCV Core
+    Audio 2
+    Notes
+Surge XT: Surge XT (https://surge-synthesizer.github.io/)
+    Flanger
+    Reverb2
+    String VCO
+    Wavetable VCO
+NYSTHI: NYSTHI (https://github.com/nysthi/nysthi/releases)
+    HotTuna TUNER
+MindMeld: MindMeld (https://www.facebook.com/MindMeldModular)
+    AuxSpanderJr
+    MixMasterJr
+ML Modules: ML Modules (https://github.com/martin-lueders/ML_modules/wiki)
+    Volt Meter
+Instruō: Instruo (https://www.instruomodular.com/)
+    øchd
+Inklen: Inklen Cable Colour Key
+    Cable Colour Key
+Impromptu: Impromptu
+    Clkd
+Hampton Harmonics: Hampton Harmonics (https://gitlab.com/hampton-harmonics/hampton-harmonics-modules)
+    Arp
+Count Modula: Count Modula (https://github.com/countmodula/VCVRackPlugins/blob/master/README.md)
+    G2T - Gate to Trigger Converter
+chowdsp: ChowDSP (https://github.com/jatinchowdhury18/ChowDSP-VCV)
+    Credit
+Bogaudio: Bogaudio (https://github.com/bogaudio/BogaudioModules/blob/master/README.md)
+    ADDR-SEQ
+    S&H
+    WALK
+Befaco: Befaco (https://vcvrack.com/Befaco)
+    Dual Atenuverter
+Audible Instruments: Audible Instruments (https://vcvrack.com/AudibleInstruments)
+    Macro Oscillator 2
+Alright Devices: Alright Devices
+    Chronoblob2
+Aaron Static: Aaron Static (https://github.com/aaronstatic/AaronStatic_modules)
+    DiatonicCV

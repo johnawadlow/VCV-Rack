@@ -1,0 +1,23 @@
+Valley: Valley (https://valleyaudio.github.io)
+    Plateau
+VCV: VCV Free (https://vcvrack.com/Free)
+    SEQ 3
+    VCA
+VCV: VCV Core
+    Audio 2
+    Notes
+MindMeld: MindMeld (https://www.facebook.com/MindMeldModular)
+    AuxSpanderJr
+    MixMasterJr
+ML Modules: ML Modules (https://github.com/martin-lueders/ML_modules/wiki)
+    Quantum
+Instruō: Instruo (https://www.instruomodular.com/)
+    øchd
+Inklen: Inklen Cable Colour Key
+    Cable Colour Key
+chowdsp: ChowDSP (https://github.com/jatinchowdhury18/ChowDSP-VCV)
+    Credit
+Audible Instruments: Audible Instruments (https://vcvrack.com/AudibleInstruments)
+    Resonator
+Alright Devices: Alright Devices
+    Chronoblob2

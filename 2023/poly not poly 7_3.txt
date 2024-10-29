@@ -1,0 +1,29 @@
+Valley: Valley (https://valleyaudio.github.io)
+    Plateau
+VCV: VCV Free (https://vcvrack.com/Free)
+    VCA
+VCV: VCV Core
+    Audio 2
+    Notes
+MindMeld: MindMeld (https://www.facebook.com/MindMeldModular)
+    AuxSpanderJr
+    MixMasterJr
+ML Modules: ML Modules (https://github.com/martin-lueders/ML_modules/wiki)
+    Quantum
+Instruō: Instruo (https://www.instruomodular.com/)
+    Tš-L
+    øchd
+Inklen: Inklen Cable Colour Key
+    Cable Colour Key
+Impromptu: Impromptu
+    Clkd
+chowdsp: ChowDSP (https://github.com/jatinchowdhury18/ChowDSP-VCV)
+    Credit
+Bogaudio: Bogaudio (https://github.com/bogaudio/BogaudioModules/blob/master/README.md)
+    ADDR-SEQ
+    ADSR
+    OFFSET
+    RGATE
+    S&H
+Befaco: Befaco (https://vcvrack.com/Befaco)
+    Dual Atenuverter
