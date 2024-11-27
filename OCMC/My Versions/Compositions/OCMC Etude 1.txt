@@ -1,0 +1,33 @@
+Valley: Valley (https://valleyaudio.github.io)
+    Plateau
+VCV: VCV Free (https://vcvrack.com/Free)
+    ADSR EG
+    Gates
+    Push
+    Quantizer
+    Scope
+    Sequential Switch 4 to 1
+    VCA
+VCV: VCV Core
+    Audio 2
+    Notes
+Surge XT: Surge XT (https://surge-synthesizer.github.io/)
+    FM2 VCO
+NYSTHI: NYSTHI (https://github.com/nysthi/nysthi/releases)
+    HotTuna TUNER
+MindMeld: MindMeld (https://www.facebook.com/MindMeldModular)
+    AuxSpanderJr
+    MixMasterJr
+Instruō: Instruo (https://www.instruomodular.com/)
+    øchd
+Inklen: Inklen Cable Colour Key
+    Cable Colour Key
+Impromptu: Impromptu (https://github.com/MarcBoule/ImpromptuModular/)
+    Clocked
+chowdsp: ChowDSP (https://github.com/jatinchowdhury18/ChowDSP-VCV)
+    Credit
+Bogaudio: Bogaudio (https://github.com/bogaudio/BogaudioModules/blob/master/README.md)
+    ADDR-SEQ
+    S&H
+Alright Devices: Alright Devices
+    Chronoblob2

@@ -1,0 +1,47 @@
+Vult: Vult Modules Free (https://modlfo.github.io/VultModules/)
+    Tangents (Free)
+Valley: Valley (https://valleyaudio.github.io)
+    Plateau
+VCV: VCV Free (https://vcvrack.com/Free)
+    ADSR EG
+    LFO
+    Mix
+    Octave
+    Quantizer
+    SEQ 3
+    Scope
+    VCA
+VCV: VCV Core
+    Audio 2
+    Notes
+Surge XT: Surge XT (https://surge-synthesizer.github.io/)
+    Flanger
+    VCF
+NYSTHI: NYSTHI (https://github.com/nysthi/nysthi/releases)
+    HotTuna TUNER
+MindMeld: MindMeld (https://www.facebook.com/MindMeldModular)
+    AuxSpanderJr
+    MixMasterJr
+ML Modules: ML Modules (https://github.com/martin-lueders/ML_modules/wiki)
+    Quantum
+JW-Modules: JW-Modules (https://github.com/jeremywen/JW-Modules)
+    Simple Clock
+Instruō: Instruo (https://www.instruomodular.com/)
+    Tš-L
+    øchd
+Inklen: Inklen Cable Colour Key
+    Cable Colour Key
+Count Modula: Count Modula (https://github.com/countmodula/VCVRackPlugins/blob/master/README.md)
+    Sample & Hold
+chowdsp: ChowDSP (https://github.com/jatinchowdhury18/ChowDSP-VCV)
+    Credit
+Bogaudio: Bogaudio (https://github.com/bogaudio/BogaudioModules/blob/master/README.md)
+    OFFSET
+    RGATE
+    WALK
+Befaco: Befaco (https://vcvrack.com/Befaco)
+    Dual Atenuverter
+Audible Instruments: Audible Instruments (https://vcvrack.com/AudibleInstruments)
+    Resonator
+Alright Devices: Alright Devices
+    Chronoblob2
