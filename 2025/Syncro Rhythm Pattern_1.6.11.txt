@@ -1,0 +1,41 @@
+Valley: Valley (https://valleyaudio.github.io)
+    Plateau
+VCV: VCV Free (https://vcvrack.com/Free)
+    LFO
+    Quantizer
+    Rescale
+    VCA
+VCV: VCV Core
+    Audio 2
+    Notes
+Surge XT: Surge XT (https://surge-synthesizer.github.io/)
+    Phaser
+NYSTHI: NYSTHI (https://github.com/nysthi/nysthi/releases)
+    HotTuna TUNER
+MindMeld: MindMeld (https://www.facebook.com/MindMeldModular)
+    AuxSpanderJr
+    MixMasterJr
+Little Utils: Little Utils (https://github.com/mgunyho/Little-Utils)
+    Bias/Semitone
+JW-Modules: JW-Modules (https://github.com/jeremywen/JW-Modules)
+    Simple Clock
+Instruō: Instruo (https://www.instruomodular.com/)
+    øchd
+Inklen: Inklen Cable Colour Key
+    Cable Colour Key
+Count Modula: Count Modula (https://github.com/countmodula/VCVRackPlugins/blob/master/README.md)
+    Chances - bernoulli gate
+    Clock Divider
+    Light Strip
+chowdsp: ChowDSP (https://github.com/jatinchowdhury18/ChowDSP-VCV)
+    Credit
+CV funk: CV funk Modules (https://github.com/codygeary/CVfunk-Modules)
+    Syncro
+Bogaudio: Bogaudio (https://github.com/bogaudio/BogaudioModules/blob/master/README.md)
+    ADDR-SEQ
+    FM-OP
+    OFFSET
+    REFTONE
+    SWITCH
+Alright Devices: Alright Devices
+    Chronoblob2
