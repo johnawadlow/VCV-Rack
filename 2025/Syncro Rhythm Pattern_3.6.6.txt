@@ -1,0 +1,34 @@
+VCV: VCV Free (https://vcvrack.com/Free)
+    LFO
+    Quantizer
+    Rescale
+    VCA
+VCV: VCV Core
+    Audio 2
+    Notes
+Sapphire: Sapphire (https://github.com/cosinekitty/sapphire)
+    Galaxy
+NYSTHI: NYSTHI (https://github.com/nysthi/nysthi/releases)
+    HotTuna TUNER
+MindMeld: MindMeld (https://www.facebook.com/MindMeldModular)
+    AuxSpanderJr
+    MixMasterJr
+Little Utils: Little Utils (https://github.com/mgunyho/Little-Utils)
+    Bias/Semitone
+JW-Modules: JW-Modules (https://github.com/jeremywen/JW-Modules)
+    Simple Clock
+Instruō: Instruo (https://www.instruomodular.com/)
+    øchd
+Inklen: Inklen Cable Colour Key
+    Cable Colour Key
+chowdsp: ChowDSP (https://github.com/jatinchowdhury18/ChowDSP-VCV)
+    Credit
+CV funk: CV funk Modules (https://github.com/codygeary/CVfunk-Modules)
+    Syncro
+Bogaudio: Bogaudio (https://github.com/bogaudio/BogaudioModules/blob/master/README.md)
+    ADDR-SEQ
+    SWITCH
+Audible Instruments: Audible Instruments (https://vcvrack.com/AudibleInstruments)
+    Resonator
+Alright Devices: Alright Devices
+    Chronoblob2
