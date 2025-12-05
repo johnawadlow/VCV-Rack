@@ -1,0 +1,49 @@
+Vult: Vult Modules Free (https://modlfo.github.io/VultModules/)
+    Tangents
+Valley: Valley (https://valleyaudio.github.io)
+    Plateau
+VCV: VCV Free (https://vcvrack.com/Free)
+    Octave
+    Quantizer
+    Rescale
+    Scope
+    VCA
+VCV: VCV Core
+    Audio 2
+    Notes
+Surge XT: Surge XT (https://surge-synthesizer.github.io/)
+    Wavetable VCO
+NYSTHI: NYSTHI (https://github.com/nysthi/nysthi/releases)
+    HotTuna TUNER
+MindMeld: MindMeld (https://www.facebook.com/MindMeldModular)
+    AuxSpanderJr
+    MixMasterJr
+Strum's VCV Modules: Mental (https://github.com/Strum/Strums_Mental_VCV_Modules)
+    MentalChord
+Instruō: Instruo (https://www.instruomodular.com/)
+    [ø]4^2 - øchd Expander
+    øchd
+Inklen: Inklen Cable Colour Key
+    Cable Colour Key
+Impromptu: Impromptu (https://github.com/MarcBoule/ImpromptuModular/)
+    Clocked
+HetrickCV: HetrickCV (https://github.com/mhetrick/hetrickcv)
+    Binary Gate
+Hampton Harmonics: Hampton Harmonics (https://gitlab.com/hampton-harmonics/hampton-harmonics-modules)
+    Arp
+Grande: Grande
+    Merge8
+Count Modula: Count Modula (https://github.com/countmodula/VCVRackPlugins/blob/master/README.md)
+    Chances - bernoulli gate
+    Clock Divider
+chowdsp: ChowDSP (https://github.com/jatinchowdhury18/ChowDSP-VCV)
+    Credit
+Bogaudio: Bogaudio (https://github.com/bogaudio/BogaudioModules/blob/master/README.md)
+    FM-OP
+    S&H
+    SWITCH
+    WALK
+Audible Instruments: Audible Instruments (https://vcvrack.com/AudibleInstruments)
+    Macro Oscillator 2
+Alright Devices: Alright Devices
+    Chronoblob2
