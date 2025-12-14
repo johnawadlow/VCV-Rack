@@ -1,0 +1,36 @@
+Venom: Venom (https://github.com/DaveBenham/VenomModules)
+    Mix Aux Send Expander
+    Mix Mute Expander
+    Mix Pan Expander
+    VCA Mix 4 Stereo
+Valley: Valley (https://valleyaudio.github.io)
+    Plateau
+VCV: VCV Free (https://vcvrack.com/Free)
+    Push
+    Quantizer
+    SEQ 3
+    Scope
+    VCA
+VCV: VCV Core
+    Audio 2
+    Notes
+Surge XT: Surge XT (https://surge-synthesizer.github.io/)
+    Delay
+    String VCO
+Nonlinear Circuits: Nonlinear Circuits (http://nonlinearcircuits.blogspot.com/)
+    Divide & Conquer
+Instruō: Instruo (https://www.instruomodular.com/)
+    [ø]4^2 - øchd Expander
+    øchd
+Inklen: Inklen Cable Colour Key
+    Cable Colour Key
+Count Modula: Count Modula (https://github.com/countmodula/VCVRackPlugins/blob/master/README.md)
+    Sample & Hold
+chowdsp: ChowDSP (https://github.com/jatinchowdhury18/ChowDSP-VCV)
+    Credit
+Bogaudio: Bogaudio (https://github.com/bogaudio/BogaudioModules/blob/master/README.md)
+    OFFSET
+    RGATE
+    WALK
+Audible Instruments: Audible Instruments (https://vcvrack.com/AudibleInstruments)
+    Bernoulli Gate
