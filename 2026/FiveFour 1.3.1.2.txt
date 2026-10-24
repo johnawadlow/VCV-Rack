@@ -1,0 +1,34 @@
+Valley: Valley (https://valleyaudio.github.io)
+    Plateau
+VCV: VCV Free (https://vcvrack.com/Free)
+    SEQ 3
+    VCA
+VCV: VCV Core
+    Audio 2
+    Notes
+Surge XT: Surge XT (https://surge-synthesizer.github.io/)
+    Wavetable VCO
+Submarine: Submarine (https://vcvrack.submarine.org.uk)
+    TD-202
+MindMeld: MindMeld (https://www.facebook.com/MindMeldModular)
+    AuxSpanderJr
+    MixMasterJr
+Instruō: Instruo (https://www.instruomodular.com/)
+    øchd
+Inklen: Inklen Cable Colour Key
+    Cable Colour Key
+Hampton Harmonics: Hampton Harmonics (https://gitlab.com/hampton-harmonics/hampton-harmonics-modules)
+    Arp
+chowdsp: ChowDSP (https://github.com/jatinchowdhury18/ChowDSP-VCV)
+    Credit
+Bogaudio: Bogaudio (https://github.com/bogaudio/BogaudioModules/blob/master/README.md)
+    ADDR-SEQ
+    ASX
+Audible Instruments: Audible Instruments (https://vcvrack.com/AudibleInstruments)
+    Macro Oscillator 2
+Alright Devices: Alright Devices
+    Chronoblob2
+Aaron Static: Aaron Static (https://github.com/aaronstatic/AaronStatic_modules)
+    ChordCV
+AS: AS (https://github.com/AScustomWorks/AS/blob/V2/README.md)
+    BPM Clock
