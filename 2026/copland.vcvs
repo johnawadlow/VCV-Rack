@@ -1,0 +1,3092 @@
+{
+  "modules": [
+    {
+      "id": 592,
+      "plugin": "AudibleInstruments",
+      "model": "Rings",
+      "version": "2.0.0",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 30.0,
+          "id": 2
+        },
+        {
+          "value": 0.15500181913375854,
+          "id": 3
+        },
+        {
+          "value": 0.59450000524520874,
+          "id": 4
+        },
+        {
+          "value": 0.85400080680847168,
+          "id": 5
+        },
+        {
+          "value": 0.5,
+          "id": 6
+        },
+        {
+          "value": 0.50700002908706665,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.46499991416931152,
+          "id": 9
+        },
+        {
+          "value": 0.14099997282028198,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        }
+      ],
+      "leftModuleId": 604,
+      "rightModuleId": 601,
+      "data": {
+        "polyphony": 0,
+        "model": 1,
+        "easterEgg": false
+      },
+      "pos": [
+        262,
+        3
+      ]
+    },
+    {
+      "id": 591,
+      "plugin": "ML_modules",
+      "model": "Quantum",
+      "version": "2.0.3",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 0.0,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        }
+      ],
+      "rightModuleId": 604,
+      "data": {
+        "scale": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "mode": 1,
+        "transpose_select": 1,
+        "toggle_mode": 0
+      },
+      "pos": [
+        248,
+        3
+      ]
+    },
+    {
+      "id": 590,
+      "plugin": "Fundamental",
+      "model": "VCA-1",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 0.24999980628490448,
+          "id": 0
+        },
+        {
+          "value": 1.0,
+          "id": 1
+        }
+      ],
+      "leftModuleId": 589,
+      "pos": [
+        232,
+        3
+      ]
+    },
+    {
+      "id": 8,
+      "plugin": "Core",
+      "model": "Notes",
+      "version": "2.6.6",
+      "params": [],
+      "leftModuleId": 4938899139708078,
+      "rightModuleId": 6606348009223351,
+      "data": {
+        "text": "Demo patch instructions:\n\n1. Choose an audio driver and device in the AUDIO-8 module.\n\n2. Use the QWERTY and ZXCVB rows of your keyboard to generate MIDI notes, which are converted to 1V/oct and GATE signals.\n\n3. Drag knobs up/down. Hold Ctrl (Cmd on Mac) while dragging to fine-tune. Right-click knobs to edit, or double-click to initialize.\n\n4. Drag ports to create and move cables. Stack multiple cables on outputs by holding Ctrl (Cmd on Mac) and dragging from an output.\n\n5. Right-click on an empty rack space to add new modules."
+      },
+      "pos": [
+        32,
+        -2
+      ]
+    },
+    {
+      "id": 589,
+      "plugin": "Fundamental",
+      "model": "SEQ3",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 2.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 5.0,
+          "id": 3
+        },
+        {
+          "value": 5.0850000381469727,
+          "id": 4
+        },
+        {
+          "value": 5.7549991607666016,
+          "id": 5
+        },
+        {
+          "value": 7.0349903106689453,
+          "id": 6
+        },
+        {
+          "value": 5.9250006675720215,
+          "id": 7
+        },
+        {
+          "value": 8.7249946594238281,
+          "id": 8
+        },
+        {
+          "value": 3.8549959659576416,
+          "id": 9
+        },
+        {
+          "value": 8.2050008773803711,
+          "id": 10
+        },
+        {
+          "value": 9.4649991989135742,
+          "id": 11
+        },
+        {
+          "value": 0.0,
+          "id": 12
+        },
+        {
+          "value": 0.0,
+          "id": 13
+        },
+        {
+          "value": 0.0,
+          "id": 14
+        },
+        {
+          "value": 0.0,
+          "id": 15
+        },
+        {
+          "value": 0.0,
+          "id": 16
+        },
+        {
+          "value": 0.0,
+          "id": 17
+        },
+        {
+          "value": 0.0,
+          "id": 18
+        },
+        {
+          "value": 0.0,
+          "id": 19
+        },
+        {
+          "value": 0.0,
+          "id": 20
+        },
+        {
+          "value": 0.0,
+          "id": 21
+        },
+        {
+          "value": 0.0,
+          "id": 22
+        },
+        {
+          "value": 0.0,
+          "id": 23
+        },
+        {
+          "value": 0.0,
+          "id": 24
+        },
+        {
+          "value": 0.0,
+          "id": 25
+        },
+        {
+          "value": 0.0,
+          "id": 26
+        },
+        {
+          "value": 0.0,
+          "id": 27
+        },
+        {
+          "value": 0.0,
+          "id": 28
+        },
+        {
+          "value": 0.0,
+          "id": 29
+        },
+        {
+          "value": 0.0,
+          "id": 30
+        },
+        {
+          "value": 0.0,
+          "id": 31
+        },
+        {
+          "value": 0.0,
+          "id": 32
+        },
+        {
+          "value": 0.0,
+          "id": 33
+        },
+        {
+          "value": 0.0,
+          "id": 34
+        },
+        {
+          "value": 0.0,
+          "id": 35
+        },
+        {
+          "value": 1.0,
+          "id": 36
+        },
+        {
+          "value": 1.0,
+          "id": 37
+        },
+        {
+          "value": 0.0,
+          "id": 38
+        }
+      ],
+      "rightModuleId": 590,
+      "data": {
+        "running": true,
+        "gates": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "clockPassthrough": true
+      },
+      "pos": [
+        210,
+        3
+      ]
+    },
+    {
+      "id": 2244467423534863,
+      "plugin": "MindMeldModular",
+      "model": "MixMasterJr",
+      "version": "2.5.1",
+      "params": [
+        {
+          "value": 0.96094238758087158,
+          "id": 0
+        },
+        {
+          "value": 1.0,
+          "id": 1
+        },
+        {
+          "value": 1.0,
+          "id": 2
+        },
+        {
+          "value": 1.0,
+          "id": 3
+        },
+        {
+          "value": 1.0,
+          "id": 4
+        },
+        {
+          "value": 1.0,
+          "id": 5
+        },
+        {
+          "value": 1.0,
+          "id": 6
+        },
+        {
+          "value": 1.0,
+          "id": 7
+        },
+        {
+          "value": 1.0,
+          "id": 8
+        },
+        {
+          "value": 1.0,
+          "id": 9
+        },
+        {
+          "value": 0.4084332287311554,
+          "id": 10
+        },
+        {
+          "value": 0.60361456871032715,
+          "id": 11
+        },
+        {
+          "value": 0.5,
+          "id": 12
+        },
+        {
+          "value": 0.5,
+          "id": 13
+        },
+        {
+          "value": 0.5,
+          "id": 14
+        },
+        {
+          "value": 0.5,
+          "id": 15
+        },
+        {
+          "value": 0.5,
+          "id": 16
+        },
+        {
+          "value": 0.5,
+          "id": 17
+        },
+        {
+          "value": 0.5,
+          "id": 18
+        },
+        {
+          "value": 0.5,
+          "id": 19
+        },
+        {
+          "value": 0.0,
+          "id": 20
+        },
+        {
+          "value": 0.0,
+          "id": 21
+        },
+        {
+          "value": 0.0,
+          "id": 22
+        },
+        {
+          "value": 0.0,
+          "id": 23
+        },
+        {
+          "value": 0.0,
+          "id": 24
+        },
+        {
+          "value": 0.0,
+          "id": 25
+        },
+        {
+          "value": 0.0,
+          "id": 26
+        },
+        {
+          "value": 0.0,
+          "id": 27
+        },
+        {
+          "value": 0.0,
+          "id": 28
+        },
+        {
+          "value": 0.0,
+          "id": 29
+        },
+        {
+          "value": 0.0,
+          "id": 30
+        },
+        {
+          "value": 0.0,
+          "id": 31
+        },
+        {
+          "value": 0.0,
+          "id": 32
+        },
+        {
+          "value": 0.0,
+          "id": 33
+        },
+        {
+          "value": 0.0,
+          "id": 34
+        },
+        {
+          "value": 0.0,
+          "id": 35
+        },
+        {
+          "value": 0.0,
+          "id": 36
+        },
+        {
+          "value": 0.0,
+          "id": 37
+        },
+        {
+          "value": 0.0,
+          "id": 38
+        },
+        {
+          "value": 0.0,
+          "id": 39
+        },
+        {
+          "value": 0.0,
+          "id": 40
+        },
+        {
+          "value": 0.0,
+          "id": 41
+        },
+        {
+          "value": 0.0,
+          "id": 42
+        },
+        {
+          "value": 0.80093216896057129,
+          "id": 43
+        },
+        {
+          "value": 0.0,
+          "id": 44
+        },
+        {
+          "value": 0.0,
+          "id": 45
+        },
+        {
+          "value": 0.0,
+          "id": 46
+        },
+        {
+          "value": 0.0,
+          "id": 47
+        },
+        {
+          "value": 0.0,
+          "id": 48
+        },
+        {
+          "value": 0.0,
+          "id": 49
+        },
+        {
+          "value": 0.0,
+          "id": 50
+        },
+        {
+          "value": 0.0,
+          "id": 51
+        },
+        {
+          "value": 13.0,
+          "id": 52
+        },
+        {
+          "value": 13.0,
+          "id": 53
+        },
+        {
+          "value": 13.0,
+          "id": 54
+        },
+        {
+          "value": 13.0,
+          "id": 55
+        },
+        {
+          "value": 13.0,
+          "id": 56
+        },
+        {
+          "value": 13.0,
+          "id": 57
+        },
+        {
+          "value": 13.0,
+          "id": 58
+        },
+        {
+          "value": 13.0,
+          "id": 59
+        },
+        {
+          "value": 20010.0,
+          "id": 60
+        },
+        {
+          "value": 20010.0,
+          "id": 61
+        },
+        {
+          "value": 20010.0,
+          "id": 62
+        },
+        {
+          "value": 20010.0,
+          "id": 63
+        },
+        {
+          "value": 20010.0,
+          "id": 64
+        },
+        {
+          "value": 20010.0,
+          "id": 65
+        },
+        {
+          "value": 20010.0,
+          "id": 66
+        },
+        {
+          "value": 20010.0,
+          "id": 67
+        },
+        {
+          "value": 13.0,
+          "id": 68
+        },
+        {
+          "value": 13.0,
+          "id": 69
+        },
+        {
+          "value": 20010.0,
+          "id": 70
+        },
+        {
+          "value": 20010.0,
+          "id": 71
+        }
+      ],
+      "rightModuleId": 3607022127247348,
+      "data": {
+        "trackLabels": "-01--02--03--04--05--06--07--08-GRP1GRP2",
+        "panLawMono": 1,
+        "panLawStereo": 1,
+        "directOutsMode": 3,
+        "directOutsSkipGroupedTracks": 0,
+        "auxSendsMode": 3,
+        "groupsControlTrackSendLevels": 0,
+        "auxReturnsMutedWhenMainSolo": 0,
+        "auxReturnsSolosMuteDry": 0,
+        "chainMode": 0,
+        "colorAndCloak": 117440512,
+        "symmetricalFade": false,
+        "fadeCvOutsWithVolCv": false,
+        "linkBitMask": 0,
+        "filterPos": 1,
+        "groupedAuxReturnFeedbackProtection": 1,
+        "ecoMode": 65535,
+        "momentaryCvButtons": 1,
+        "masterFaderScalesSends": 0,
+        "polySpreadVandP": 0,
+        "linearVolCvInputs": 0,
+        "id_t0_gainAdjust": 1.0,
+        "id_t0_fadeRate": 0.0,
+        "id_t0_fadeProfile": 0.0,
+        "id_t0_directOutsMode": 3,
+        "id_t0_auxSendsMode": 3,
+        "id_t0_panLawStereo": 1,
+        "id_t0_vuColorThemeLocal": 0,
+        "id_t0_filterPos": 1,
+        "id_t0_dispColorLocal": 0,
+        "id_t0_momentCvMuteLocal": 1,
+        "id_t0_momentCvSoloLocal": 1,
+        "id_t0_polyStereo": 0,
+        "id_t0_panCvLevel": 1.0,
+        "id_t0_stereoWidth": 1.0,
+        "id_t0_invertInput": 0,
+        "id_t1_gainAdjust": 1.0,
+        "id_t1_fadeRate": 0.0,
+        "id_t1_fadeProfile": 0.0,
+        "id_t1_directOutsMode": 3,
+        "id_t1_auxSendsMode": 3,
+        "id_t1_panLawStereo": 1,
+        "id_t1_vuColorThemeLocal": 0,
+        "id_t1_filterPos": 1,
+        "id_t1_dispColorLocal": 0,
+        "id_t1_momentCvMuteLocal": 1,
+        "id_t1_momentCvSoloLocal": 1,
+        "id_t1_polyStereo": 0,
+        "id_t1_panCvLevel": 1.0,
+        "id_t1_stereoWidth": 1.0,
+        "id_t1_invertInput": 0,
+        "id_t2_gainAdjust": 1.0,
+        "id_t2_fadeRate": 0.0,
+        "id_t2_fadeProfile": 0.0,
+        "id_t2_directOutsMode": 3,
+        "id_t2_auxSendsMode": 3,
+        "id_t2_panLawStereo": 1,
+        "id_t2_vuColorThemeLocal": 0,
+        "id_t2_filterPos": 1,
+        "id_t2_dispColorLocal": 0,
+        "id_t2_momentCvMuteLocal": 1,
+        "id_t2_momentCvSoloLocal": 1,
+        "id_t2_polyStereo": 0,
+        "id_t2_panCvLevel": 1.0,
+        "id_t2_stereoWidth": 1.0,
+        "id_t2_invertInput": 0,
+        "id_t3_gainAdjust": 1.0,
+        "id_t3_fadeRate": 0.0,
+        "id_t3_fadeProfile": 0.0,
+        "id_t3_directOutsMode": 3,
+        "id_t3_auxSendsMode": 3,
+        "id_t3_panLawStereo": 1,
+        "id_t3_vuColorThemeLocal": 0,
+        "id_t3_filterPos": 1,
+        "id_t3_dispColorLocal": 0,
+        "id_t3_momentCvMuteLocal": 1,
+        "id_t3_momentCvSoloLocal": 1,
+        "id_t3_polyStereo": 0,
+        "id_t3_panCvLevel": 1.0,
+        "id_t3_stereoWidth": 1.0,
+        "id_t3_invertInput": 0,
+        "id_t4_gainAdjust": 1.0,
+        "id_t4_fadeRate": 0.0,
+        "id_t4_fadeProfile": 0.0,
+        "id_t4_directOutsMode": 3,
+        "id_t4_auxSendsMode": 3,
+        "id_t4_panLawStereo": 1,
+        "id_t4_vuColorThemeLocal": 0,
+        "id_t4_filterPos": 1,
+        "id_t4_dispColorLocal": 0,
+        "id_t4_momentCvMuteLocal": 1,
+        "id_t4_momentCvSoloLocal": 1,
+        "id_t4_polyStereo": 0,
+        "id_t4_panCvLevel": 1.0,
+        "id_t4_stereoWidth": 1.0,
+        "id_t4_invertInput": 0,
+        "id_t5_gainAdjust": 1.0,
+        "id_t5_fadeRate": 0.0,
+        "id_t5_fadeProfile": 0.0,
+        "id_t5_directOutsMode": 3,
+        "id_t5_auxSendsMode": 3,
+        "id_t5_panLawStereo": 1,
+        "id_t5_vuColorThemeLocal": 0,
+        "id_t5_filterPos": 1,
+        "id_t5_dispColorLocal": 0,
+        "id_t5_momentCvMuteLocal": 1,
+        "id_t5_momentCvSoloLocal": 1,
+        "id_t5_polyStereo": 0,
+        "id_t5_panCvLevel": 1.0,
+        "id_t5_stereoWidth": 1.0,
+        "id_t5_invertInput": 0,
+        "id_t6_gainAdjust": 1.0,
+        "id_t6_fadeRate": 0.0,
+        "id_t6_fadeProfile": 0.0,
+        "id_t6_directOutsMode": 3,
+        "id_t6_auxSendsMode": 3,
+        "id_t6_panLawStereo": 1,
+        "id_t6_vuColorThemeLocal": 0,
+        "id_t6_filterPos": 1,
+        "id_t6_dispColorLocal": 0,
+        "id_t6_momentCvMuteLocal": 1,
+        "id_t6_momentCvSoloLocal": 1,
+        "id_t6_polyStereo": 0,
+        "id_t6_panCvLevel": 1.0,
+        "id_t6_stereoWidth": 1.0,
+        "id_t6_invertInput": 0,
+        "id_t7_gainAdjust": 1.0,
+        "id_t7_fadeRate": 0.0,
+        "id_t7_fadeProfile": 0.0,
+        "id_t7_directOutsMode": 3,
+        "id_t7_auxSendsMode": 3,
+        "id_t7_panLawStereo": 1,
+        "id_t7_vuColorThemeLocal": 0,
+        "id_t7_filterPos": 1,
+        "id_t7_dispColorLocal": 0,
+        "id_t7_momentCvMuteLocal": 1,
+        "id_t7_momentCvSoloLocal": 1,
+        "id_t7_polyStereo": 0,
+        "id_t7_panCvLevel": 1.0,
+        "id_t7_stereoWidth": 1.0,
+        "id_t7_invertInput": 0,
+        "id_g0_gainAdjust": 1.0,
+        "id_g0_fadeRate": 0.0,
+        "id_g0_fadeProfile": 0.0,
+        "id_g0_directOutsMode": 3,
+        "id_g0_auxSendsMode": 3,
+        "id_g0_panLawStereo": 1,
+        "id_g0_vuColorThemeLocal": 0,
+        "id_g0_filterPos": 1,
+        "id_g0_dispColorLocal": 0,
+        "id_g0_momentCvMuteLocal": 1,
+        "id_g0_momentCvSoloLocal": 1,
+        "id_g0_panCvLevel": 1.0,
+        "id_g0_stereoWidth": 1.0,
+        "id_g1_gainAdjust": 1.0,
+        "id_g1_fadeRate": 0.0,
+        "id_g1_fadeProfile": 0.0,
+        "id_g1_directOutsMode": 3,
+        "id_g1_auxSendsMode": 3,
+        "id_g1_panLawStereo": 1,
+        "id_g1_vuColorThemeLocal": 0,
+        "id_g1_filterPos": 1,
+        "id_g1_dispColorLocal": 0,
+        "id_g1_momentCvMuteLocal": 1,
+        "id_g1_momentCvSoloLocal": 1,
+        "id_g1_panCvLevel": 1.0,
+        "id_g1_stereoWidth": 1.0,
+        "dcBlock": false,
+        "clipping": 0,
+        "fadeRate": 0.0,
+        "fadeProfile": 0.0,
+        "vuColorThemeLocal": 0,
+        "dispColorLocal": 0,
+        "momentCvMuteLocal": 1,
+        "momentCvDimLocal": 1,
+        "momentCvMonoLocal": 1,
+        "chainOnly": 0,
+        "dimGain": 0.25119000673294067,
+        "masterLabel": "MASTER"
+      },
+      "pos": [
+        -57,
+        -2
+      ]
+    },
+    {
+      "id": 593,
+      "plugin": "ImpromptuModular",
+      "model": "Clocked",
+      "version": "2.5.0",
+      "params": [
+        {
+          "value": 120.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 1.0,
+          "id": 2
+        },
+        {
+          "value": -18.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.5,
+          "id": 8
+        },
+        {
+          "value": 0.5,
+          "id": 9
+        },
+        {
+          "value": 0.5,
+          "id": 10
+        },
+        {
+          "value": 0.5,
+          "id": 11
+        },
+        {
+          "value": 0.0,
+          "id": 12
+        },
+        {
+          "value": 0.0,
+          "id": 13
+        },
+        {
+          "value": 0.0,
+          "id": 14
+        },
+        {
+          "value": 0.0,
+          "id": 15
+        },
+        {
+          "value": 0.0,
+          "id": 16
+        },
+        {
+          "value": 0.0,
+          "id": 17
+        },
+        {
+          "value": 0.0,
+          "id": 18
+        },
+        {
+          "value": 0.0,
+          "id": 19
+        }
+      ],
+      "leftModuleId": 1655743673924976,
+      "data": {
+        "panelTheme": 0,
+        "panelContrast": 220.0,
+        "running": true,
+        "displayDelayNoteMode": true,
+        "bpmDetectionMode": false,
+        "resetOnStartStop": 0,
+        "ppqn": 4,
+        "resetClockOutputsHigh": true,
+        "momentaryRunInput": true,
+        "forceCvOnBpmOut": false,
+        "bpmInputScale": 1.0,
+        "bpmInputOffset": 0.0,
+        "clockMaster": false
+      },
+      "pos": [
+        -139,
+        0
+      ]
+    },
+    {
+      "id": 604,
+      "plugin": "NYSTHI",
+      "model": "HotTuna",
+      "version": "2.4.23",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        }
+      ],
+      "leftModuleId": 591,
+      "rightModuleId": 592,
+      "data": {
+        "m_use_DOREMI": false,
+        "m_low_power_mode": false,
+        "m_use_bemolle": false
+      },
+      "pos": [
+        256,
+        3
+      ]
+    },
+    {
+      "id": 594,
+      "plugin": "Fundamental",
+      "model": "SEQ3",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 2.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 4.0,
+          "id": 3
+        },
+        {
+          "value": 4.2150020599365234,
+          "id": 4
+        },
+        {
+          "value": 2.130000114440918,
+          "id": 5
+        },
+        {
+          "value": 0.95999991893768311,
+          "id": 6
+        },
+        {
+          "value": 2.4000017642974854,
+          "id": 7
+        },
+        {
+          "value": 2.2650003433227539,
+          "id": 8
+        },
+        {
+          "value": 3.0149986743927002,
+          "id": 9
+        },
+        {
+          "value": 2.4900007247924805,
+          "id": 10
+        },
+        {
+          "value": 1.904999852180481,
+          "id": 11
+        },
+        {
+          "value": 0.0,
+          "id": 12
+        },
+        {
+          "value": 0.0,
+          "id": 13
+        },
+        {
+          "value": 0.0,
+          "id": 14
+        },
+        {
+          "value": 0.0,
+          "id": 15
+        },
+        {
+          "value": 0.0,
+          "id": 16
+        },
+        {
+          "value": 0.0,
+          "id": 17
+        },
+        {
+          "value": 0.0,
+          "id": 18
+        },
+        {
+          "value": 0.0,
+          "id": 19
+        },
+        {
+          "value": 0.0,
+          "id": 20
+        },
+        {
+          "value": 0.0,
+          "id": 21
+        },
+        {
+          "value": 0.0,
+          "id": 22
+        },
+        {
+          "value": 0.0,
+          "id": 23
+        },
+        {
+          "value": 0.0,
+          "id": 24
+        },
+        {
+          "value": 0.0,
+          "id": 25
+        },
+        {
+          "value": 0.0,
+          "id": 26
+        },
+        {
+          "value": 0.0,
+          "id": 27
+        },
+        {
+          "value": 0.0,
+          "id": 28
+        },
+        {
+          "value": 0.0,
+          "id": 29
+        },
+        {
+          "value": 0.0,
+          "id": 30
+        },
+        {
+          "value": 0.0,
+          "id": 31
+        },
+        {
+          "value": 0.0,
+          "id": 32
+        },
+        {
+          "value": 0.0,
+          "id": 33
+        },
+        {
+          "value": 0.0,
+          "id": 34
+        },
+        {
+          "value": 0.0,
+          "id": 35
+        },
+        {
+          "value": 1.0,
+          "id": 36
+        },
+        {
+          "value": 1.0,
+          "id": 37
+        },
+        {
+          "value": 0.0,
+          "id": 38
+        }
+      ],
+      "rightModuleId": 595,
+      "data": {
+        "running": true,
+        "gates": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "clockPassthrough": true
+      },
+      "pos": [
+        127,
+        1
+      ]
+    },
+    {
+      "id": 595,
+      "plugin": "Fundamental",
+      "model": "VCA-1",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 0.24999980628490448,
+          "id": 0
+        },
+        {
+          "value": 1.0,
+          "id": 1
+        }
+      ],
+      "leftModuleId": 594,
+      "rightModuleId": 597,
+      "pos": [
+        149,
+        1
+      ]
+    },
+    {
+      "id": 596,
+      "plugin": "ML_modules",
+      "model": "Quantum",
+      "version": "2.0.3",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 0.0,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        }
+      ],
+      "rightModuleId": 599,
+      "data": {
+        "scale": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "mode": 1,
+        "transpose_select": 1,
+        "toggle_mode": 0
+      },
+      "pos": [
+        166,
+        1
+      ]
+    },
+    {
+      "id": 597,
+      "plugin": "Fundamental",
+      "model": "Octave",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": -1.0,
+          "id": 0
+        }
+      ],
+      "leftModuleId": 595,
+      "pos": [
+        152,
+        1
+      ]
+    },
+    {
+      "id": 598,
+      "plugin": "AudibleInstruments",
+      "model": "Rings",
+      "version": "2.0.0",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 30.0,
+          "id": 2
+        },
+        {
+          "value": 0.65450108051300049,
+          "id": 3
+        },
+        {
+          "value": 0.59450000524520874,
+          "id": 4
+        },
+        {
+          "value": 0.40700098872184753,
+          "id": 5
+        },
+        {
+          "value": 0.5,
+          "id": 6
+        },
+        {
+          "value": 0.15600000321865082,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": -0.36300000548362732,
+          "id": 9
+        },
+        {
+          "value": 0.21900002658367157,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        }
+      ],
+      "leftModuleId": 599,
+      "rightModuleId": 600,
+      "data": {
+        "polyphony": 0,
+        "model": 1,
+        "easterEgg": false
+      },
+      "pos": [
+        180,
+        1
+      ]
+    },
+    {
+      "id": 599,
+      "plugin": "NYSTHI",
+      "model": "HotTuna",
+      "version": "2.4.23",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        }
+      ],
+      "leftModuleId": 596,
+      "rightModuleId": 598,
+      "data": {
+        "m_use_DOREMI": false,
+        "m_low_power_mode": false,
+        "m_use_bemolle": false
+      },
+      "pos": [
+        174,
+        1
+      ]
+    },
+    {
+      "id": 600,
+      "plugin": "AlrightDevices",
+      "model": "Chronoblob2",
+      "version": "2.1.0",
+      "params": [
+        {
+          "value": 0.46385544538497925,
+          "id": 0
+        },
+        {
+          "value": 0.44749996066093445,
+          "id": 1
+        },
+        {
+          "value": 0.40000006556510925,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        }
+      ],
+      "leftModuleId": 598,
+      "data": {
+        "delay_mode": 0,
+        "hold_behavior": 0,
+        "sync_prescaler": 6
+      },
+      "pos": [
+        194,
+        1
+      ]
+    },
+    {
+      "id": 602,
+      "plugin": "Instruo",
+      "model": "ochd",
+      "version": "2.2.0",
+      "params": [
+        {
+          "value": 0.47437971830368042,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        }
+      ],
+      "leftModuleId": 7165792898400914,
+      "rightModuleId": 1655743673924976,
+      "data": {
+        "deviations": {
+          "lfos": [
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 154.69999694824219,
+                "minimum": 0.14699999988079071,
+                "absMinimum": 0.00029400002676993608,
+                "absMaximum": 160.88798522949219
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 84.739997863769531,
+                "minimum": 0.081600002944469452,
+                "absMinimum": 0.00016320002032443881,
+                "absMaximum": 88.129592895507813
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 42.259998321533203,
+                "minimum": 0.041700001806020737,
+                "absMinimum": 8.3400009316392243e-5,
+                "absMaximum": 43.950397491455078
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 22.010000228881836,
+                "minimum": 0.022199999541044235,
+                "absMinimum": 4.4399999751476571e-5,
+                "absMaximum": 22.890399932861328
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 10.369999885559082,
+                "minimum": 0.010200000368058681,
+                "absMinimum": 2.0400002540554851e-5,
+                "absMaximum": 10.784799575805664
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 4.6999998092651367,
+                "minimum": 0.0050599998794496059,
+                "absMinimum": 1.0120000297320075e-5,
+                "absMaximum": 4.8879995346069336
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 2.119999885559082,
+                "minimum": 0.0021299999207258224,
+                "absMinimum": 4.2599999687809031e-6,
+                "absMaximum": 2.2047998905181885
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 1.0099999904632568,
+                "minimum": 0.0010000000474974513,
+                "absMinimum": 2.0000002223241609e-6,
+                "absMaximum": 1.0503998994827271
+              }
+            }
+          ]
+        }
+      },
+      "pos": [
+        -147,
+        0
+      ]
+    },
+    {
+      "id": 601,
+      "plugin": "AlrightDevices",
+      "model": "Chronoblob2",
+      "version": "2.1.0",
+      "params": [
+        {
+          "value": 0.44337353110313416,
+          "id": 0
+        },
+        {
+          "value": 0.44749996066093445,
+          "id": 1
+        },
+        {
+          "value": 0.39879524707794189,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        }
+      ],
+      "leftModuleId": 592,
+      "data": {
+        "delay_mode": 0,
+        "hold_behavior": 0,
+        "sync_prescaler": 6
+      },
+      "pos": [
+        276,
+        3
+      ]
+    },
+    {
+      "id": 606,
+      "plugin": "Valley",
+      "model": "Plateau",
+      "version": "2.4.5",
+      "params": [
+        {
+          "value": 0.34220799803733826,
+          "id": 0
+        },
+        {
+          "value": 1.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 4.3896088600158691,
+          "id": 3
+        },
+        {
+          "value": 4.2467527389526367,
+          "id": 4
+        },
+        {
+          "value": 0.65974026918411255,
+          "id": 5
+        },
+        {
+          "value": 9.3399925231933594,
+          "id": 6
+        },
+        {
+          "value": 0.32555907964706421,
+          "id": 7
+        },
+        {
+          "value": 7.9610419273376465,
+          "id": 8
+        },
+        {
+          "value": 6.0519495010375977,
+          "id": 9
+        },
+        {
+          "value": 0.079220779240131378,
+          "id": 10
+        },
+        {
+          "value": 0.74675369262695313,
+          "id": 11
+        },
+        {
+          "value": 5.4454488754272461,
+          "id": 12
+        },
+        {
+          "value": 0.0,
+          "id": 13
+        },
+        {
+          "value": 0.0,
+          "id": 14
+        },
+        {
+          "value": 0.0,
+          "id": 15
+        },
+        {
+          "value": 0.0,
+          "id": 16
+        },
+        {
+          "value": 0.0,
+          "id": 17
+        },
+        {
+          "value": 0.0,
+          "id": 18
+        },
+        {
+          "value": 0.0,
+          "id": 19
+        },
+        {
+          "value": 0.0,
+          "id": 20
+        },
+        {
+          "value": 0.0,
+          "id": 21
+        },
+        {
+          "value": 0.0,
+          "id": 22
+        },
+        {
+          "value": 0.0,
+          "id": 23
+        },
+        {
+          "value": 0.0,
+          "id": 24
+        },
+        {
+          "value": 0.0,
+          "id": 25
+        },
+        {
+          "value": 0.0,
+          "id": 26
+        },
+        {
+          "value": 0.0,
+          "id": 27
+        },
+        {
+          "value": 0.0,
+          "id": 28
+        },
+        {
+          "value": 0.0,
+          "id": 29
+        },
+        {
+          "value": 1.0,
+          "id": 30
+        }
+      ],
+      "leftModuleId": 3607022127247348,
+      "data": {
+        "frozen": false,
+        "freezeToggle": false,
+        "panelStyle": 0,
+        "tuned": 0,
+        "diffuseInput": 1,
+        "preDelayCVSens": 0,
+        "inputSensitivity": 0,
+        "outputSaturation": 0
+      },
+      "pos": [
+        9,
+        -2
+      ]
+    },
+    {
+      "id": 6606348009223351,
+      "plugin": "Inklen-CableColourKey",
+      "model": "CableColourKey",
+      "version": "2.0.3",
+      "params": [],
+      "leftModuleId": 8,
+      "data": {
+        "cableColors": [
+          "#929000",
+          "#945200",
+          "#ff9300",
+          "#009193"
+        ],
+        "theme": 3
+      },
+      "pos": [
+        48,
+        -2
+      ]
+    },
+    {
+      "id": 6530620669180702,
+      "plugin": "Bogaudio",
+      "model": "Bogaudio-Walk",
+      "version": "2.6.47",
+      "params": [
+        {
+          "value": 0.24698787927627563,
+          "id": 0
+        },
+        {
+          "value": -0.32530122995376587,
+          "id": 1
+        },
+        {
+          "value": 1.0,
+          "id": 2
+        }
+      ],
+      "leftModuleId": 4541084754346152,
+      "rightModuleId": 6679020810981426,
+      "data": {
+        "poly_input": 0,
+        "jump_mode": "jump"
+      },
+      "pos": [
+        304,
+        -1
+      ]
+    },
+    {
+      "id": 8899234417303677,
+      "plugin": "Fundamental",
+      "model": "Quantizer",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        }
+      ],
+      "leftModuleId": 8113354226023503,
+      "data": {
+        "enabledNotes": [
+          true,
+          false,
+          false,
+          true,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "pos": [
+        -99,
+        0
+      ]
+    },
+    {
+      "id": 7165792898400914,
+      "plugin": "Instruo",
+      "model": "ochd",
+      "version": "2.2.0",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        }
+      ],
+      "rightModuleId": 602,
+      "data": {
+        "deviations": {
+          "lfos": [
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 151.88587951660156,
+                "minimum": 0.14738893508911133,
+                "absMinimum": 0.00029941054526716471,
+                "absMaximum": 158.37496948242187
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 83.897445678710938,
+                "minimum": 0.08167768269777298,
+                "absMinimum": 0.00016614065680187196,
+                "absMaximum": 88.668304443359375
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 42.161888122558594,
+                "minimum": 0.041469734162092209,
+                "absMinimum": 8.3770850324071944e-5,
+                "absMaximum": 43.772502899169922
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 22.043241500854492,
+                "minimum": 0.022507477551698685,
+                "absMinimum": 4.392174378153868e-5,
+                "absMaximum": 22.902923583984375
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 10.175756454467773,
+                "minimum": 0.010264457203447819,
+                "absMinimum": 2.040253093582578e-5,
+                "absMaximum": 10.815945625305176
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 4.6640586853027344,
+                "minimum": 0.0050328387878835201,
+                "absMinimum": 1.0021745765698142e-5,
+                "absMaximum": 4.9165091514587402
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 2.1099908351898193,
+                "minimum": 0.0021188317332416773,
+                "absMinimum": 4.310587883082917e-6,
+                "absMaximum": 2.2304394245147705
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 1.0094901323318481,
+                "minimum": 0.0010100314393639565,
+                "absMinimum": 1.9824897208309267e-6,
+                "absMaximum": 1.0632071495056152
+              }
+            }
+          ]
+        }
+      },
+      "pos": [
+        -151,
+        0
+      ]
+    },
+    {
+      "id": 8113354226023503,
+      "plugin": "Fundamental",
+      "model": "VCA-1",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 0.2124999612569809,
+          "id": 0
+        },
+        {
+          "value": 1.0,
+          "id": 1
+        }
+      ],
+      "rightModuleId": 8899234417303677,
+      "pos": [
+        -102,
+        0
+      ]
+    },
+    {
+      "id": 4799951823918723,
+      "plugin": "AudibleInstruments",
+      "model": "Branches",
+      "version": "2.0.0",
+      "params": [
+        {
+          "value": 0.17108415067195892,
+          "id": 0
+        },
+        {
+          "value": 0.5,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        }
+      ],
+      "leftModuleId": 846477676865125,
+      "rightModuleId": 6851200877665714,
+      "data": {
+        "modes": [
+          false,
+          false
+        ]
+      },
+      "pos": [
+        -115,
+        0
+      ]
+    },
+    {
+      "id": 4541084754346152,
+      "plugin": "Instruo",
+      "model": "ochd_exp",
+      "version": "2.2.0",
+      "params": [],
+      "leftModuleId": 8911486266490025,
+      "rightModuleId": 6530620669180702,
+      "pos": [
+        300,
+        -1
+      ]
+    },
+    {
+      "id": 6679020810981426,
+      "plugin": "Fundamental",
+      "model": "Rescale",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 1.0,
+          "id": 0
+        },
+        {
+          "value": -1.9036122560501099,
+          "id": 1
+        },
+        {
+          "value": 10.0,
+          "id": 2
+        },
+        {
+          "value": -10.0,
+          "id": 3
+        }
+      ],
+      "leftModuleId": 6530620669180702,
+      "rightModuleId": 6542802093625292,
+      "data": {
+        "multiplier": 1.0,
+        "reflectMin": false,
+        "reflectMax": false
+      },
+      "pos": [
+        307,
+        -1
+      ]
+    },
+    {
+      "id": 5926881511421716,
+      "plugin": "Fundamental",
+      "model": "Scope",
+      "version": "2.6.4",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": -3.7707695960998535,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 1.0,
+          "id": 7
+        }
+      ],
+      "leftModuleId": 8477217628146998,
+      "pos": [
+        316,
+        -1
+      ]
+    },
+    {
+      "id": 8911486266490025,
+      "plugin": "Instruo",
+      "model": "ochd",
+      "version": "2.2.0",
+      "params": [
+        {
+          "value": 0.48915642499923706,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        }
+      ],
+      "rightModuleId": 4541084754346152,
+      "data": {
+        "deviations": {
+          "lfos": [
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 154.39654541015625,
+                "minimum": 0.14510133862495422,
+                "absMinimum": 0.00029952646582387388,
+                "absMaximum": 157.7091064453125
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 85.027801513671875,
+                "minimum": 0.082658112049102783,
+                "absMinimum": 0.00016451391275040805,
+                "absMaximum": 88.955039978027344
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 41.623600006103516,
+                "minimum": 0.041502922773361206,
+                "absMinimum": 8.4111183241475374e-5,
+                "absMaximum": 44.314094543457031
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 21.632318496704102,
+                "minimum": 0.022321140393614769,
+                "absMinimum": 4.4547698053065687e-5,
+                "absMaximum": 22.630502700805664
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 10.494372367858887,
+                "minimum": 0.010245316661894321,
+                "absMinimum": 2.0642002709791996e-5,
+                "absMaximum": 10.960339546203613
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 4.6754627227783203,
+                "minimum": 0.0051585296168923378,
+                "absMinimum": 1.0296270374965388e-5,
+                "absMaximum": 4.8955140113830566
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 2.0791010856628418,
+                "minimum": 0.0021481621079146862,
+                "absMinimum": 4.3382310650486033e-6,
+                "absMaximum": 2.186516284942627
+              }
+            },
+            {
+              "amplitude": 5.5,
+              "frequency": {
+                "maximum": 1.0285087823867798,
+                "minimum": 0.0010178880766034126,
+                "absMinimum": 2.0360209873615531e-6,
+                "absMaximum": 1.034143328666687
+              }
+            }
+          ]
+        }
+      },
+      "pos": [
+        296,
+        -1
+      ]
+    },
+    {
+      "id": 1655743673924976,
+      "plugin": "Instruo",
+      "model": "ochd_exp",
+      "version": "2.2.0",
+      "params": [],
+      "leftModuleId": 602,
+      "rightModuleId": 593,
+      "pos": [
+        -143,
+        0
+      ]
+    },
+    {
+      "id": 8477217628146998,
+      "plugin": "SynthKit",
+      "model": "Addition",
+      "version": "2.0.1",
+      "params": [],
+      "leftModuleId": 6542802093625292,
+      "rightModuleId": 5926881511421716,
+      "pos": [
+        313,
+        -1
+      ]
+    },
+    {
+      "id": 6542802093625292,
+      "plugin": "Bogaudio",
+      "model": "Bogaudio-Mult",
+      "version": "2.6.47",
+      "params": [],
+      "leftModuleId": 6679020810981426,
+      "rightModuleId": 8477217628146998,
+      "data": {},
+      "pos": [
+        310,
+        -1
+      ]
+    },
+    {
+      "id": 6959462928126956,
+      "plugin": "Bogaudio",
+      "model": "Bogaudio-SampleHold",
+      "version": "2.6.47",
+      "params": [
+        {
+          "value": 0.0,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.0,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        }
+      ],
+      "leftModuleId": 6851200877665714,
+      "data": {
+        "poly_input": 0,
+        "noise_type": 0,
+        "range_offset": 1.0,
+        "range_scale": 5.0,
+        "smoothing_ms": 0.0
+      },
+      "pos": [
+        -106,
+        0
+      ]
+    },
+    {
+      "id": 6851200877665714,
+      "plugin": "Bogaudio",
+      "model": "Bogaudio-Walk",
+      "version": "2.6.47",
+      "params": [
+        {
+          "value": 0.10000000149011612,
+          "id": 0
+        },
+        {
+          "value": -0.43975886702537537,
+          "id": 1
+        },
+        {
+          "value": 1.0,
+          "id": 2
+        }
+      ],
+      "leftModuleId": 4799951823918723,
+      "rightModuleId": 6959462928126956,
+      "data": {
+        "poly_input": 0,
+        "jump_mode": "jump"
+      },
+      "pos": [
+        -109,
+        0
+      ]
+    },
+    {
+      "id": 3607022127247348,
+      "plugin": "MindMeldModular",
+      "model": "AuxExpanderJr",
+      "version": "2.5.1",
+      "params": [
+        {
+          "value": 0.72349590063095093,
+          "id": 0
+        },
+        {
+          "value": 0.0,
+          "id": 1
+        },
+        {
+          "value": 0.0,
+          "id": 2
+        },
+        {
+          "value": 0.0,
+          "id": 3
+        },
+        {
+          "value": 0.74759197235107422,
+          "id": 4
+        },
+        {
+          "value": 0.0,
+          "id": 5
+        },
+        {
+          "value": 0.0,
+          "id": 6
+        },
+        {
+          "value": 0.0,
+          "id": 7
+        },
+        {
+          "value": 0.0,
+          "id": 8
+        },
+        {
+          "value": 0.0,
+          "id": 9
+        },
+        {
+          "value": 0.0,
+          "id": 10
+        },
+        {
+          "value": 0.0,
+          "id": 11
+        },
+        {
+          "value": 0.0,
+          "id": 12
+        },
+        {
+          "value": 0.0,
+          "id": 13
+        },
+        {
+          "value": 0.0,
+          "id": 14
+        },
+        {
+          "value": 0.0,
+          "id": 15
+        },
+        {
+          "value": 0.0,
+          "id": 16
+        },
+        {
+          "value": 0.0,
+          "id": 17
+        },
+        {
+          "value": 0.0,
+          "id": 18
+        },
+        {
+          "value": 0.0,
+          "id": 19
+        },
+        {
+          "value": 0.0,
+          "id": 20
+        },
+        {
+          "value": 0.0,
+          "id": 21
+        },
+        {
+          "value": 0.0,
+          "id": 22
+        },
+        {
+          "value": 0.0,
+          "id": 23
+        },
+        {
+          "value": 0.0,
+          "id": 24
+        },
+        {
+          "value": 0.0,
+          "id": 25
+        },
+        {
+          "value": 0.0,
+          "id": 26
+        },
+        {
+          "value": 0.0,
+          "id": 27
+        },
+        {
+          "value": 0.0,
+          "id": 28
+        },
+        {
+          "value": 0.0,
+          "id": 29
+        },
+        {
+          "value": 0.0,
+          "id": 30
+        },
+        {
+          "value": 0.0,
+          "id": 31
+        },
+        {
+          "value": 0.0,
+          "id": 32
+        },
+        {
+          "value": 0.0,
+          "id": 33
+        },
+        {
+          "value": 0.0,
+          "id": 34
+        },
+        {
+          "value": 0.0,
+          "id": 35
+        },
+        {
+          "value": 0.0,
+          "id": 36
+        },
+        {
+          "value": 0.0,
+          "id": 37
+        },
+        {
+          "value": 0.0,
+          "id": 38
+        },
+        {
+          "value": 0.0,
+          "id": 39
+        },
+        {
+          "value": 0.0,
+          "id": 40
+        },
+        {
+          "value": 0.0,
+          "id": 41
+        },
+        {
+          "value": 0.0,
+          "id": 42
+        },
+        {
+          "value": 0.0,
+          "id": 43
+        },
+        {
+          "value": 0.0,
+          "id": 44
+        },
+        {
+          "value": 0.0,
+          "id": 45
+        },
+        {
+          "value": 0.0,
+          "id": 46
+        },
+        {
+          "value": 0.0,
+          "id": 47
+        },
+        {
+          "value": 0.0,
+          "id": 48
+        },
+        {
+          "value": 0.0,
+          "id": 49
+        },
+        {
+          "value": 0.0,
+          "id": 50
+        },
+        {
+          "value": 0.0,
+          "id": 51
+        },
+        {
+          "value": 0.0,
+          "id": 52
+        },
+        {
+          "value": 0.0,
+          "id": 53
+        },
+        {
+          "value": 0.0,
+          "id": 54
+        },
+        {
+          "value": 0.0,
+          "id": 55
+        },
+        {
+          "value": 0.0,
+          "id": 56
+        },
+        {
+          "value": 0.0,
+          "id": 57
+        },
+        {
+          "value": 0.0,
+          "id": 58
+        },
+        {
+          "value": 0.0,
+          "id": 59
+        },
+        {
+          "value": 0.0,
+          "id": 60
+        },
+        {
+          "value": 0.0,
+          "id": 61
+        },
+        {
+          "value": 1.0,
+          "id": 62
+        },
+        {
+          "value": 1.0,
+          "id": 63
+        },
+        {
+          "value": 1.0,
+          "id": 64
+        },
+        {
+          "value": 1.0,
+          "id": 65
+        },
+        {
+          "value": 0.5,
+          "id": 66
+        },
+        {
+          "value": 0.5,
+          "id": 67
+        },
+        {
+          "value": 0.5,
+          "id": 68
+        },
+        {
+          "value": 0.5,
+          "id": 69
+        },
+        {
+          "value": 1.0,
+          "id": 70
+        },
+        {
+          "value": 1.0,
+          "id": 71
+        },
+        {
+          "value": 1.0,
+          "id": 72
+        },
+        {
+          "value": 1.0,
+          "id": 73
+        }
+      ],
+      "leftModuleId": 2244467423534863,
+      "rightModuleId": 606,
+      "data": {
+        "directOutsModeLocal": 50529027,
+        "panLawStereoLocal": 16843009,
+        "vuColorThemeLocal": 0,
+        "dispColorAuxLocal": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "momentCvRetMuteLocal": 16843009,
+        "momentCvRetSoloLocal": 16843009,
+        "momentCvTrackMuteLocal": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "momentCvGroupMuteLocal": [
+          1,
+          1
+        ],
+        "auxFadeRatesAndProfiles": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "auxLabels": "AUXAAUXBAUXCAUXD",
+        "id_x0_hpfCutoffFreq": 13.0,
+        "id_x0_lpfCutoffFreq": 20010.0,
+        "id_x0_stereoWidth": 1.0,
+        "id_x1_hpfCutoffFreq": 13.0,
+        "id_x1_lpfCutoffFreq": 20010.0,
+        "id_x1_stereoWidth": 1.0,
+        "id_x2_hpfCutoffFreq": 13.0,
+        "id_x2_lpfCutoffFreq": 20010.0,
+        "id_x2_stereoWidth": 1.0,
+        "id_x3_hpfCutoffFreq": 13.0,
+        "id_x3_lpfCutoffFreq": 20010.0,
+        "id_x3_stereoWidth": 1.0,
+        "panCvLevels": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "pos": [
+        -21,
+        -2
+      ]
+    },
+    {
+      "id": 4938899139708078,
+      "plugin": "Core",
+      "model": "AudioInterface2",
+      "version": "2.6.6",
+      "params": [
+        {
+          "value": 1.0,
+          "id": 0
+        }
+      ],
+      "rightModuleId": 8,
+      "data": {
+        "audio": {
+          "driver": 6,
+          "deviceName": "Realtek HD Audio 2nd output (Realtek(R) Audio)",
+          "sampleRate": 96000.0,
+          "blockSize": 256,
+          "inputOffset": 0,
+          "outputOffset": 0
+        },
+        "dcFilter": true
+      },
+      "pos": [
+        27,
+        -2
+      ]
+    },
+    {
+      "id": 846477676865125,
+      "plugin": "NYSTHI",
+      "model": "Label",
+      "version": "2.4.23",
+      "params": [],
+      "rightModuleId": 4799951823918723,
+      "data": {
+        "m_unipolar": false,
+        "m_abs_value": false,
+        "m_scale_mode": 1,
+        "m_poly_out": 1,
+        "m_ltf0": "I once remembered"
+      },
+      "pos": [
+        -117,
+        0
+      ]
+    }
+  ],
+  "cables": [
+    {
+      "id": 1109,
+      "outputModuleId": 2244467423534863,
+      "outputId": 2,
+      "inputModuleId": 4938899139708078,
+      "inputId": 0,
+      "color": "#ff9300"
+    },
+    {
+      "id": 1110,
+      "outputModuleId": 2244467423534863,
+      "outputId": 3,
+      "inputModuleId": 4938899139708078,
+      "inputId": 1,
+      "color": "#929000"
+    },
+    {
+      "id": 1072,
+      "outputModuleId": 592,
+      "outputId": 0,
+      "inputModuleId": 601,
+      "inputId": 5,
+      "color": "#ff9300"
+    },
+    {
+      "id": 1073,
+      "outputModuleId": 592,
+      "outputId": 1,
+      "inputModuleId": 601,
+      "inputId": 6,
+      "color": "#009193"
+    },
+    {
+      "id": 1893425001487281,
+      "outputModuleId": 4541084754346152,
+      "outputId": 2,
+      "inputModuleId": 8477217628146998,
+      "inputId": 0,
+      "color": "#009193"
+    },
+    {
+      "id": 8060765718868971,
+      "outputModuleId": 6530620669180702,
+      "outputId": 0,
+      "inputModuleId": 8477217628146998,
+      "inputId": 1,
+      "color": "#945200"
+    },
+    {
+      "id": 1077,
+      "outputModuleId": 597,
+      "outputId": 0,
+      "inputModuleId": 596,
+      "inputId": 0,
+      "color": "#ff9300"
+    },
+    {
+      "id": 1202,
+      "outputModuleId": 8899234417303677,
+      "outputId": 0,
+      "inputModuleId": 596,
+      "inputId": 1,
+      "color": "#009193"
+    },
+    {
+      "id": 1074,
+      "outputModuleId": 590,
+      "outputId": 0,
+      "inputModuleId": 591,
+      "inputId": 0,
+      "color": "#929000"
+    },
+    {
+      "id": 1201,
+      "outputModuleId": 8899234417303677,
+      "outputId": 0,
+      "inputModuleId": 591,
+      "inputId": 1,
+      "color": "#929000"
+    },
+    {
+      "id": 6146748444863659,
+      "outputModuleId": 606,
+      "outputId": 0,
+      "inputModuleId": 3607022127247348,
+      "inputId": 0,
+      "color": "#929000"
+    },
+    {
+      "id": 6883932502942372,
+      "outputModuleId": 606,
+      "outputId": 1,
+      "inputModuleId": 3607022127247348,
+      "inputId": 1,
+      "color": "#929000"
+    },
+    {
+      "id": 2170083171107717,
+      "outputModuleId": 8477217628146998,
+      "outputId": 0,
+      "inputModuleId": 5926881511421716,
+      "inputId": 0,
+      "color": "#009193"
+    },
+    {
+      "id": 2391342965363732,
+      "outputModuleId": 6679020810981426,
+      "outputId": 0,
+      "inputModuleId": 5926881511421716,
+      "inputId": 1,
+      "color": "#945200"
+    },
+    {
+      "id": 1092,
+      "outputModuleId": 602,
+      "outputId": 5,
+      "inputModuleId": 598,
+      "inputId": 0,
+      "color": "#929000"
+    },
+    {
+      "id": 1108,
+      "outputModuleId": 602,
+      "outputId": 4,
+      "inputModuleId": 598,
+      "inputId": 2,
+      "color": "#ff9300"
+    },
+    {
+      "id": 1078,
+      "outputModuleId": 596,
+      "outputId": 0,
+      "inputModuleId": 598,
+      "inputId": 6,
+      "color": "#929000"
+    },
+    {
+      "id": 1061,
+      "outputModuleId": 3607022127247348,
+      "outputId": 0,
+      "inputModuleId": 606,
+      "inputId": 0,
+      "color": "#ff9300"
+    },
+    {
+      "id": 1062,
+      "outputModuleId": 3607022127247348,
+      "outputId": 4,
+      "inputModuleId": 606,
+      "inputId": 1,
+      "color": "#009193"
+    },
+    {
+      "id": 8217591626133910,
+      "outputModuleId": 4799951823918723,
+      "outputId": 0,
+      "inputModuleId": 6959462928126956,
+      "inputId": 0,
+      "color": "#929000"
+    },
+    {
+      "id": 8664411886427437,
+      "outputModuleId": 6851200877665714,
+      "outputId": 0,
+      "inputModuleId": 6959462928126956,
+      "inputId": 1,
+      "color": "#929000"
+    },
+    {
+      "id": 1076,
+      "outputModuleId": 595,
+      "outputId": 0,
+      "inputModuleId": 597,
+      "inputId": 0,
+      "color": "#945200"
+    },
+    {
+      "id": 3443884751860414,
+      "outputModuleId": 5926881511421716,
+      "outputId": 1,
+      "inputModuleId": 597,
+      "inputId": 1,
+      "color": "#009193"
+    },
+    {
+      "id": 3048740423595009,
+      "outputModuleId": 8477217628146998,
+      "outputId": 0,
+      "inputModuleId": 6679020810981426,
+      "inputId": 0,
+      "color": "#929000"
+    },
+    {
+      "id": 1087,
+      "outputModuleId": 600,
+      "outputId": 0,
+      "inputModuleId": 2244467423534863,
+      "inputId": 0,
+      "color": "#009193"
+    },
+    {
+      "id": 1088,
+      "outputModuleId": 600,
+      "outputId": 1,
+      "inputModuleId": 2244467423534863,
+      "inputId": 1,
+      "color": "#ff9300"
+    },
+    {
+      "id": 1089,
+      "outputModuleId": 601,
+      "outputId": 0,
+      "inputModuleId": 2244467423534863,
+      "inputId": 2,
+      "color": "#945200"
+    },
+    {
+      "id": 1090,
+      "outputModuleId": 601,
+      "outputId": 1,
+      "inputModuleId": 2244467423534863,
+      "inputId": 3,
+      "color": "#009193"
+    },
+    {
+      "id": 1069,
+      "outputModuleId": 593,
+      "outputId": 1,
+      "inputModuleId": 589,
+      "inputId": 1,
+      "color": "#929000"
+    },
+    {
+      "id": 1084,
+      "outputModuleId": 593,
+      "outputId": 4,
+      "inputModuleId": 589,
+      "inputId": 2,
+      "color": "#ff9300"
+    },
+    {
+      "id": 1085,
+      "outputModuleId": 598,
+      "outputId": 0,
+      "inputModuleId": 600,
+      "inputId": 5,
+      "color": "#945200"
+    },
+    {
+      "id": 1086,
+      "outputModuleId": 598,
+      "outputId": 1,
+      "inputModuleId": 600,
+      "inputId": 6,
+      "color": "#929000"
+    },
+    {
+      "id": 1091,
+      "outputModuleId": 602,
+      "outputId": 7,
+      "inputModuleId": 592,
+      "inputId": 0,
+      "color": "#945200"
+    },
+    {
+      "id": 1096,
+      "outputModuleId": 602,
+      "outputId": 6,
+      "inputModuleId": 592,
+      "inputId": 2,
+      "color": "#945200"
+    },
+    {
+      "id": 1071,
+      "outputModuleId": 591,
+      "outputId": 0,
+      "inputModuleId": 592,
+      "inputId": 6,
+      "color": "#ff9300"
+    },
+    {
+      "id": 8493374652414310,
+      "outputModuleId": 6959462928126956,
+      "outputId": 0,
+      "inputModuleId": 8113354226023503,
+      "inputId": 1,
+      "color": "#929000"
+    },
+    {
+      "id": 1070,
+      "outputModuleId": 589,
+      "outputId": 1,
+      "inputModuleId": 590,
+      "inputId": 1,
+      "color": "#945200"
+    },
+    {
+      "id": 1075,
+      "outputModuleId": 594,
+      "outputId": 1,
+      "inputModuleId": 595,
+      "inputId": 1,
+      "color": "#945200"
+    },
+    {
+      "id": 2178655892789794,
+      "outputModuleId": 593,
+      "outputId": 3,
+      "inputModuleId": 4799951823918723,
+      "inputId": 0,
+      "color": "#929000"
+    },
+    {
+      "id": 1081,
+      "outputModuleId": 593,
+      "outputId": 2,
+      "inputModuleId": 594,
+      "inputId": 1,
+      "color": "#009193"
+    },
+    {
+      "id": 1083,
+      "outputModuleId": 593,
+      "outputId": 4,
+      "inputModuleId": 594,
+      "inputId": 2,
+      "color": "#945200"
+    },
+    {
+      "id": 1082,
+      "outputModuleId": 596,
+      "outputId": 0,
+      "inputModuleId": 599,
+      "inputId": 1,
+      "color": "#009193"
+    },
+    {
+      "id": 1098,
+      "outputModuleId": 591,
+      "outputId": 0,
+      "inputModuleId": 604,
+      "inputId": 1,
+      "color": "#945200"
+    },
+    {
+      "id": 1973418502965158,
+      "outputModuleId": 8113354226023503,
+      "outputId": 0,
+      "inputModuleId": 8899234417303677,
+      "inputId": 0,
+      "color": "#929000"
+    }
+  ]
+}
